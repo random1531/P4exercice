@@ -308,6 +308,48 @@
   margin: 0;
   font-weight: 500;
 }
+.RestaurantCard{
+  width: 490px;
+  height: 251px;
+  border-radius: 15px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.RestaurantCard img{
+  width: 100%;
+  max-height: 75%;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+}
+
+.restaurantInfo{
+  padding: 10px;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-around;
+  height: 25%;
+  
+}
+
+.restaurantInfo h2{
+  padding: 0;
+  margin: 0;
+}
+
+.icons{
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  height: 15px;
+  color: white;
+}
+
+.icons:hover{
+  color: black;
+}
 
 @media (min-width: 768px) {
   .contentWrapper {

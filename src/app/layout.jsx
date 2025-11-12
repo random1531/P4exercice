@@ -8,6 +8,7 @@ import Header from "@/components/Header/Header";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUtensils, faHandshakeAngle } from "@fortawesome/free-solid-svg-icons";
 
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -39,6 +40,7 @@ export default function RootLayout({ children }) {
           <main className={styles.mainContent}>
             <div className={styles.contentWrapper}>
               {children}
+            
             </div>
           </main>
 
