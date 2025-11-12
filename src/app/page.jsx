@@ -1,9 +1,12 @@
 import Image from "next/image";
 import styles from "./page.module.css";
 import Steps from "@/components/Steps/Steps";
+import RestaurantCard from "@/components/MenuItem/RestaurantCarad";
+import restaurants from "../data/restaurants.json";
 
 
-
+const data = restaurants;
+console.log(data);
 export default function Home() {
   return (
     <>
@@ -26,6 +29,16 @@ export default function Home() {
         <div className={styles.restaurantsContent}>
           <h2>Restaurants</h2>
           <div className={styles.restaurantGrid}>
+
+          {restaurants.restaurants.map(element =>(
+            <RestaurantCard
+              key={element.name}
+              name={element.name}
+              picture={element.image}
+              location={element.location}
+              linkName={element.slug}
+              />
+          ))}
             
           </div>
         </div>
